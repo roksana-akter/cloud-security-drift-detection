@@ -1,7 +1,5 @@
 # Cloud Security Drift Detection Platform
 
-**Project 57/70 · Advanced · Working educational reference implementation · MIT License**
-
 ![Actual browser preview of Cloud Security Drift Detection Platform](assets/preview.png)
 
 > **Demo disclosure:** The screenshot and defaults use **synthetic example inputs**. This project does not include verified client data, a deployed public service, validated scientific findings, formal certification, or evidence of organizational adoption. It is an upload-ready, runnable MVP—not a production security product.
