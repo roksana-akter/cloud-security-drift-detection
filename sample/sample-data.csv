@@ -1,0 +1,9 @@
+id,name,likelihood,impact,exposure,cost,benefit,status,owner,confidence
+SAMPLE-57-01,IAM role change,4,3,4,850,2600,Open,Operations,0.65
+SAMPLE-57-02,Public ingress,3,4,5,1200,1700,In progress,IT,0.72
+SAMPLE-57-03,Missing encryption,5,4,4,2000,5500,Review,Leadership,0.81
+SAMPLE-57-04,Security logging,2,5,3,450,4700,Closed,Risk,0.55
+SAMPLE-57-05,Resource tags,4,5,4,1350,3800,Open,Operations,0.42
+SAMPLE-57-06,Backup policy,3,4,5,650,1400,In progress,IT,0.92
+SAMPLE-57-07,Storage access,5,2,4,2100,3200,Review,Leadership,0.77
+SAMPLE-57-08,Configuration baseline,2,3,3,400,2300,Closed,Risk,0.35
